@@ -10,7 +10,7 @@ jobs:
       - uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          user: reumer06
+          user: flourem
           template: classic
           base: header, activity, community, repositories
           config_display: large
